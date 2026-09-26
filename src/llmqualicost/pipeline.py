@@ -3840,6 +3840,49 @@ def part6_derived_analyses(aa_df, metrics, imec, hw_prices):
             }}
 
 
+def part_ui_tco_breakdown(metrics, six_matched, hw_prices):
+    """Per-model, per-GPU (gpu_count=1, GPU-count-invariant -- see
+    self_hosted_config_curve's own docstring) TCO breakdown. Feeds
+    build_ui_data.py so the interactive UI's TCO panel and live GPU-sizing
+    math can read from data/processed/ only, never re-deriving the cost
+    model or reading data/raw/ directly."""
+    print("\n" + "=" * 70)
+    print("PART UI: per-model TCO breakdown (for the interactive UI)")
+    print("=" * 70)
+    configs = pd.read_csv(PROC / "six_model_inferencex_configs.csv")
+    rows = []
+    for _, r in six_matched.iterrows():
+        cost_row = configs[(configs.model_name == r.model_name) & (configs.is_cost_row == True)]
+        if cost_row.empty:
+            continue
+        cost_row = cost_row.iloc[0]
+        price, tdp, overrides = _hw_spec(r.self_hosted_hw_key, hw_prices)
+        hw = TCOHardwareSpec(name=r.self_hosted_hw_key, gpu_price_usd=price, gpu_tdp_kw=tdp,
+                              price_source="hardware_price_selection.csv (central)", tdp_source="constants.py TDP_KW")
+        a_kwargs = dict(gpu_count=1)
+        a_kwargs.update(overrides)
+        b = TCOModel(hw, TCOAssumptions(**a_kwargs)).breakdown()
+        rows.append({
+            "model_name": r.model_name, "hardware": r.self_hosted_hw_key,
+            "gpu_count_total_benchmarked_unit": cost_row.gpu_count_total,
+            "aggregate_tput_per_gpu_tokens_s": cost_row.aggregate_tput_per_gpu_tokens_s,
+            "gpu_price_usd": price,
+            "gpu_capex_per_gpu_usd": b["gpu_capex"], "host_capex_per_gpu_usd": b["host_capex"],
+            "total_capex_per_gpu_usd": b["total_capex"],
+            "annual_electricity_per_gpu_usd": b["annual_electricity"],
+            "annual_maintenance_per_gpu_usd": b["annual_maintenance"],
+            "annual_facility_per_gpu_usd": b["annual_facility"],
+            "annual_networking_per_gpu_usd": b["annual_networking"],
+            "annual_opex_per_gpu_usd": b["annual_opex"],
+            "cost_per_gpu_hour_usd": b["cost_per_gpu_hour"],
+            "lifetime_years": b["lifetime_years"],
+        })
+    df = pd.DataFrame(rows)
+    df.to_csv(PROC / "six_model_tco_breakdown.csv", index=False)
+    print(f"  Wrote six_model_tco_breakdown.csv ({len(df)} rows, per-GPU/GPU-count-invariant)")
+    return df
+
+
 if __name__ == "__main__":
     import time
     t0 = time.time()
@@ -3873,6 +3916,8 @@ if __name__ == "__main__":
     same_shape_figs = part5f_same_shape_primary_figures(metrics, six_matched, hw_prices_for_a6, model_intro, fig_info, same_shape)
 
     volume_scenarios = part5g_imec_volume_scenarios(metrics, six_matched, hw_prices_for_a6, fig_info, same_shape)
+
+    tco_breakdown = part_ui_tco_breakdown(metrics, six_matched, hw_prices_for_a6)
 
     derived = part6_derived_analyses(aa_df, metrics, imec, hw_prices_for_a6)
 

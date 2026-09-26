@@ -1,0 +1,7 @@
+quality_threshold,n_eligible,cheapest_commercial_model,cheapest_commercial_cost_per_task_usd,cheapest_self_hosted_model,cheapest_self_hosted_asymptotic_cost_per_task_usd,break_even_tasks_per_month,status,imec_tasks_per_month,imec_over_break_even_ratio
+18.4204249294815,6,"DeepSeek V4.1 Flash (Reasoning, Max Effort)",0.02494071957851295,Qwen3.5 397B A17B (Reasoning),0.03132291239533909,,Never,4500000.0,
+35.9967791278402,5,"DeepSeek V4.1 Flash (Reasoning, Max Effort)",0.02494071957851295,"DeepSeek V4.1 Flash (Reasoning, Max Effort)",0.0991252334617805,,Never,4500000.0,
+39.456167472527,4,"DeepSeek V4.1 Flash (Reasoning, Max Effort)",0.02494071957851295,"DeepSeek V4.1 Flash (Reasoning, Max Effort)",0.0991252334617805,,Never,4500000.0,
+39.8223021864741,3,Qwen3.8-Flash-Next,0.050855811073332716,Qwen3.8-Flash-Next,0.14137121396348884,,Never,4500000.0,
+43.5938229518782,2,GLM-5.3 (max),0.242783886370018,Kimi K3 (max),0.42803782420773584,,Never,4500000.0,
+44.777392385614,1,GLM-5.3 (max),0.242783886370018,GLM-5.3 (max),0.7586809083068324,,Never,4500000.0,

@@ -1,0 +1,7 @@
+canonical_model_id,aa_slug,model_name,economics_index_score,identity_confidence
+MODEL-657C8D6FA373,glm-5-3,GLM-5.3 (max),51.197306919987646,"EXACT (researcher-confirmed, six_model_study)"
+MODEL-F2BDE59F9B7F,kimi-k3,Kimi K3 (max),53.41886652378746,"EXACT (researcher-confirmed, six_model_study)"
+MODEL-6E1CB42E202B,qwen3-8-flash-next,Qwen3.8-Flash-Next,47.16640330552982,"EXACT (researcher-confirmed, six_model_study)"
+MODEL-643512AB9840,deepseek-v4-1-flash,"DeepSeek V4.1 Flash (Reasoning, Max Effort)",44.57588171918442,"EXACT (researcher-confirmed, six_model_study)"
+MODEL-D4279D0F63A5,deepseek-v4-pro,"DeepSeek V4 Pro 0813 (Reasoning, Max Effort)",44.05760978529504,"EXACT (researcher-confirmed, six_model_study)"
+MODEL-DF32DF94DF4B,qwen3-5-397b-a17b,Qwen3.5 397B A17B (Reasoning),28.0761798154155,"EXACT (researcher-confirmed, six_model_study)"

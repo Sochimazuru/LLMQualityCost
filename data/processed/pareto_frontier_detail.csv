@@ -1,0 +1,6 @@
+model_name,deployment,x_intelligence_per_second,y_intelligence_per_dollar,label
+"DeepSeek V4.1 Flash (Reasoning, Max Effort)",commercial,0.139960454315063,1581.9979591334434,DS-V4.1-Flash (commercial)
+Kimi K3 (max),commercial,0.1943800643366898,74.66450004284883,Kimi K3 (commercial)
+GLM-5.3 (max),self-hosted,0.1955080701952301,20.712449053526818,"GLM-5.3 (self-hosted, InferenceX conc=4, gpu_count_total=8)"
+GLM-5.3 (max),self-hosted,0.20048916752504492,13.817427259631083,"GLM-5.3 (self-hosted, InferenceX conc=1, gpu_count_total=8)"
+Kimi K3 (max),self-hosted,0.20081967683874283,9.94603740485367,"Kimi K3 (self-hosted, InferenceX conc=1, gpu_count_total=16)"

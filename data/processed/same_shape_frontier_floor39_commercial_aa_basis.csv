@@ -1,0 +1,3 @@
+x,y,model,provider,intelligence_index,is_controlled,aa_slug,label
+0.03197942546630659,347.7187924216406,MiMo-V2.6-Pro,Xiaomi,46.3242065310383,False,mimo-v2-6-pro,MiMo-V2.6-Pro (Xiaomi)
+0.6631306668881317,160.28106873501108,GPT-6 Sol (medium),OpenAI,39.7820971749522,False,gpt-6-sol-medium,GPT-6 Sol (medium) (OpenAI)

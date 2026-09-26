@@ -1,0 +1,4 @@
+x,y,model,provider,is_controlled,intelligence_index,mode_used,label
+0.0610944612249491,167.347273305434,"DeepSeek V4 Pro 0813 (Reasoning, Max Effort)",DeepInfra,True,35.9967791278402,upper_a,DS-V4-Pro (DeepInfra) · H200
+0.139960454315063,27.34711455615291,"DeepSeek V4.1 Flash (Reasoning, Max Effort)",Databricks,True,39.456167472527,upper_a,DS-V4.1-Flash (Databricks) · B300
+0.1943800643366898,2.646407080358036,Kimi K3 (max),LithosAI,True,43.5938229518782,upper_a,Kimi K3 (LithosAI) · GB200

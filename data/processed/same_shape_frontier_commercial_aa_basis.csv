@@ -1,0 +1,3 @@
+x,y,model,provider,intelligence_index,is_controlled,aa_slug,label
+1.238502397897361,4666.243989655724,GPT-6 Luna (low),OpenAI,20.9225480080866,False,gpt-6-luna-low,GPT-6 Luna (low) (OpenAI)
+2.078993133401215,126.54032367182418,Celeris-1,Celeris,6.3469533538601,False,celeris-1,Celeris-1 (Celeris)

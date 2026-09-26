@@ -1,0 +1,7 @@
+model_name,study_id,provider,field,cache_hit_price_per_1m,status
+GLM-5.3 (max),M4,DigitalOcean,cache_hit_price_per_1m (commercial_provider_observations.csv),0.2,available
+Kimi K3 (max),M3,LithosAI,cache_hit_price_per_1m (commercial_provider_observations.csv),0.24,available
+Qwen3.8-Flash-Next,M6,Alibaba Cloud,cache_hit_price_per_1m (commercial_provider_observations.csv),0.016,available
+"DeepSeek V4.1 Flash (Reasoning, Max Effort)",M2,Databricks,cache_hit_price_per_1m (commercial_provider_observations.csv),0.028,available
+"DeepSeek V4 Pro 0813 (Reasoning, Max Effort)",M1,DeepInfra,cache_hit_price_per_1m (commercial_provider_observations.csv),0.1,available
+Qwen3.5 397B A17B (Reasoning),M5,SiliconFlow,cache_hit_price_per_1m (commercial_provider_observations.csv),,NOT PUBLISHED by this provider

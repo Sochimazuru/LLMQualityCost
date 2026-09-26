@@ -1,0 +1,3 @@
+model,deployment,provider_source,intelligence_index,intelligence_per_second,intelligence_per_dollar
+GPT-6 Luna (low),commercial,OpenAI,20.9225480080866,1.238502397897361,4666.243989655724
+Celeris-1,commercial,Celeris,6.3469533538601,2.078993133401215,126.54032367182418

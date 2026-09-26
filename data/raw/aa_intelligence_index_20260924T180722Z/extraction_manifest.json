@@ -1,0 +1,16 @@
+{
+  "source": "Artificial Analysis Intelligence Index",
+  "source_page_of_record": "https://artificialanalysis.ai/evaluations/artificial-analysis-intelligence-index",
+  "extraction_endpoints": [
+    "https://artificialanalysis.ai/models (catalog)",
+    "https://artificialanalysis.ai/models/{slug} (per-model detail)"
+  ],
+  "extraction_method": "Live website server-rendered Next.js flight-data payload, same method as research/capability_aware_serving/scripts/extract_aa.py (imported, not duplicated). No API key used/available; no auth bypass.",
+  "retrieval_timestamp_utc": "20260924T180722Z",
+  "models_list_http_status": 200,
+  "n_models_live_catalog": 672,
+  "n_model_detail_pages_fetched": 672,
+  "n_model_detail_pages_successful": 672,
+  "n_model_detail_pages_failed": 0,
+  "errors_sample": []
+}

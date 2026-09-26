@@ -1,0 +1,36 @@
+# Python
+__pycache__/
+*.pyc
+.pytest_cache/
+.ipynb_checkpoints/
+*.egg-info/
+
+# Environment / secrets
+.env
+**/.env
+
+# This repo has no archive/ directory (nothing was moved here from serving_optimizer/'s
+# archive-bound content) -- kept as a rule anyway in case one is created later.
+archive/
+
+# OS
+.DS_Store
+
+# The pipeline is one script that also regenerates superseded/appendix figures
+# (pre-same-shape Pareto, APPENDIX short-input break-even/credit-sweep, and the
+# demoted six-derived-analyses figures) as a side effect of a full run. Only the
+# 7 final figures listed in the README are tracked; these regenerate on every
+# run but are intentionally not committed.
+figures/fig2_intelligence_per_second_vs_dollar.png
+figures/fig2_same_shape_frontiers.png
+figures/fig2_three_frontiers.png
+figures/fig2_three_frontiers_floor39.png
+figures/fig3_break_even_selected_models.png
+figures/fig3b_break_even_APPENDIX_short-input_api-priced-without-input-tokens.png
+figures/fig4_credit_sweep_APPENDIX_short-input_api-priced-without-input-tokens.png
+figures/fig_appendix_intelligence_threshold_sweep.png
+figures/fig_break_even_workload.png
+figures/fig_commercial_premium.png
+figures/fig_copilot_reference_comparison.png
+figures/fig_minimum_utilisation.png
+figures/fig_waiting_time_value.png

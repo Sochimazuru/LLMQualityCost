@@ -1,0 +1,4 @@
+credits_per_task,copilot_median_quality_context,cheapest_model,side,cost_per_task_usd,imec_reference_cost_per_task_usd,price_ratio,modeled_cheaper_than_reference
+1,38.9755886799637,"DeepSeek V4.1 Flash (Reasoning, Max Effort)",commercial,0.024800719578512948,0.01,2.480071957851295,False
+2,38.9755886799637,"DeepSeek V4.1 Flash (Reasoning, Max Effort)",commercial,0.024800719578512948,0.02,1.2400359789256474,False
+3,38.9755886799637,"DeepSeek V4.1 Flash (Reasoning, Max Effort)",commercial,0.024800719578512948,0.03,0.8266906526170983,True

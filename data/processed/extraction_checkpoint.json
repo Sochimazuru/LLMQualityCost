@@ -1,0 +1,10 @@
+{
+  "total_models_extracted": 672,
+  "models_with_intelligence_index_score": 663,
+  "models_with_rank": 663,
+  "models_with_token_data": 168,
+  "models_with_reasoning_answer_split": 168,
+  "models_with_evaluation_version_identity": 672,
+  "n_token_ratio_flags": 47,
+  "n_unique_model_slug_combinations": 672
+}

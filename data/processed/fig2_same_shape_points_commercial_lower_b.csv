@@ -1,0 +1,6 @@
+x,y,model,provider,is_controlled,intelligence_index,mode_used,label
+0.022109220095187374,19.70772830391087,GLM-5.3 (max),DigitalOcean,True,44.777392385614,lower_b,GLM-5.3 (DigitalOcean) · B200
+0.1943800643366898,20.08376763305622,Kimi K3 (max),LithosAI,True,43.5938229518782,lower_b,Kimi K3 (LithosAI) · GB200
+0.01936166188208775,164.54945796656932,Qwen3.8-Flash-Next,Alibaba Cloud,True,39.8223021864741,lower_b,Qwen3.8-FN (Alibaba Cloud) · B200
+0.139960454315063,127.93880410661717,"DeepSeek V4.1 Flash (Reasoning, Max Effort)",Databricks,True,39.456167472527,lower_b,DS-V4.1-Flash (Databricks) · B300
+0.0610944612249491,241.7238392189602,"DeepSeek V4 Pro 0813 (Reasoning, Max Effort)",DeepInfra,True,35.9967791278402,lower_b,DS-V4-Pro (DeepInfra) · H200

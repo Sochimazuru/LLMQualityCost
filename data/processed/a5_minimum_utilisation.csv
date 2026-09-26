@@ -1,0 +1,7 @@
+model_name,intelligence_index_score,cheapest_commercial_model,cheapest_commercial_cost_per_task_usd,required_utilisation,tco_model_assumption_utilisation,difference_vs_assumption,feasibility
+GLM-5.3 (max),44.777392385614,"DeepSeek V4.1 Flash (Reasoning, Max Effort)",0.02494071957851295,-4.398399981312668,0.85,-5.248399981312668,Not achievable: even a zero-power-draw assumption (u=0) exceeds the commercial target
+Kimi K3 (max),43.5938229518782,"DeepSeek V4.1 Flash (Reasoning, Max Effort)",0.02494071957851295,-2.3870627407500873,0.85,-3.2370627407500874,Not achievable: even a zero-power-draw assumption (u=0) exceeds the commercial target
+Qwen3.8-Flash-Next,39.8223021864741,"DeepSeek V4.1 Flash (Reasoning, Max Effort)",0.02494071957851295,-3.63162658410958,0.85,-4.48162658410958,Not achievable: even a zero-power-draw assumption (u=0) exceeds the commercial target
+"DeepSeek V4.1 Flash (Reasoning, Max Effort)",39.456167472527,"DeepSeek V4.1 Flash (Reasoning, Max Effort)",0.02494071957851295,-3.1773696977946235,0.85,-4.027369697794623,Not achievable: even a zero-power-draw assumption (u=0) exceeds the commercial target
+"DeepSeek V4 Pro 0813 (Reasoning, Max Effort)",35.9967791278402,"DeepSeek V4.1 Flash (Reasoning, Max Effort)",0.02494071957851295,-4.28095031477531,0.85,-5.130950314775309,Not achievable: even a zero-power-draw assumption (u=0) exceeds the commercial target
+Qwen3.5 397B A17B (Reasoning),18.4204249294815,"DeepSeek V4.1 Flash (Reasoning, Max Effort)",0.02494071957851295,0.04056832617535933,0.85,-0.8094316738246407,Achievable

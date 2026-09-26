@@ -1,0 +1,4 @@
+Comparable rows: 168
+Flagged (>20% diff): 47
+Rows missing one/both canonical fields: 1008
+canonicalIntelligenceIndexTokenCount.* and intelligenceIndexOutputTokensPerTask.* both come from the SAME per-model AA record (same snapshot, same evaluation namespace), so they are directly comparable in principle; where either is missing for a model it is recorded as such, not imputed.

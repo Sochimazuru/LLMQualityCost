@@ -1,0 +1,45 @@
+copilot_model,aa_slug,aaii_score,status,note
+GPT-5 mini,gpt-5-mini,16.7730881042515,FOUND,AA base slug; effort tier unspecified by Copilot doc
+GPT-5.3-Codex,gpt-5-3-codex,32.5028174368983,FOUND,exact
+GPT-5.4 (Default tier),gpt-5-4,38.9755886799637,FOUND,Default tier = AA base slug
+GPT-5.4 (Long context tier),,,MISSING,no separate long-context AA entry
+GPT-5.4 mini,gpt-5-4-mini,24.0682169231964,FOUND,exact
+GPT-5.4 nano,gpt-5-4-nano,20.7197352504557,FOUND,exact
+GPT-5.5 (Default tier),gpt-5-5,38.3556437590607,FOUND,Default tier = AA base slug
+GPT-5.5 (Long context tier),,,MISSING,no separate long-context AA entry
+GPT-5.6 Luna (Default tier),gpt-5-6-luna,37.3244239690841,FOUND,Default tier = AA base slug
+GPT-5.6 Luna (Long context tier),,,MISSING,no separate long-context AA entry
+GPT-5.6 Sol (Default tier),gpt-5-6-sol,46.9727068915036,FOUND,Default tier = AA base slug
+GPT-5.6 Sol (Long context tier),,,MISSING,no separate long-context AA entry
+GPT-5.6 Terra (Default tier),gpt-5-6-terra,42.0829248239494,FOUND,Default tier = AA base slug
+GPT-5.6 Terra (Long context tier),,,MISSING,no separate long-context AA entry
+GPT-6 Astra (Default tier),gpt-6-astra,52.673669395513,FOUND,Default tier = AA base slug
+GPT-6 Astra (Long context tier),,,MISSING,no separate long-context AA entry
+GPT-6 Luna (Default tier),gpt-6-luna,37.2559686869738,FOUND,Default tier = AA base slug
+GPT-6 Luna (Long context tier),,,MISSING,no separate long-context AA entry
+GPT-6 Sol (Default tier),gpt-6-sol,47.5276426437724,FOUND,Default tier = AA base slug
+GPT-6 Sol (Long context tier),,,MISSING,no separate long-context AA entry
+Claude Haiku 4.5,claude-4-5-haiku,15.410949885381,FOUND,AA base slug (non-reasoning); reasoning variant also exists at 16.88
+Claude Sonnet 4,claude-4-sonnet,16.6124406514554,FOUND,AA base slug (non-reasoning); reasoning variant also exists at 18.92
+Claude Sonnet 4.6,claude-sonnet-4-6,24.6869297210126,FOUND,AA base slug; adaptive-reasoning variant also exists at 30.06
+Claude Opus 4.7,claude-opus-4-7,40.6897928205908,FOUND,exact
+Claude Opus 4.8,claude-opus-4-8,41.7899103794639,FOUND,exact
+Claude Opus 5,claude-opus-5,50.7771115797629,FOUND,exact
+Claude Opus 5.5,claude-opus-5-5,57.6223698102963,FOUND,exact
+Claude Sonnet 5,claude-sonnet-5,38.1638712882576,FOUND,exact
+Claude Opus 4.8 (fast mode) (preview),,,MISSING,no fast-mode/preview AA entry
+Claude Fable 5,claude-fable-5,49.6258202733378,FOUND,exact
+Claude Fable 5.1,claude-fable-5-1,53.3549259623252,FOUND,exact
+Gemini 3.5 Flash,gemini-3-5-flash,32.5983283695905,FOUND,AA base slug = (high)
+Gemini 3.6 Flash,gemini-3-6-flash,33.9785928920714,FOUND,AA base slug = (high)
+Gemini 3.7 Flash,gemini-3-7-flash,39.0594566404896,FOUND,AA base slug = (high)
+Gemini 3.8 Flash,gemini-3-8-flash,40.9262321765904,FOUND,AA base slug = (high)
+MAI-Code-1.1-Flash,,,MISSING,no AA entry found
+Grok 4.5 (Default tier),grok-4-5,38.8121153240657,FOUND,Default tier = AA base slug
+Grok 4.5 (Long context tier),,,MISSING,no separate long-context AA entry
+Grok 4.6 (Default tier),grok-4-6,44.3113073012592,FOUND,Default tier = AA base slug
+Grok 4.6 (Long context tier),,,MISSING,no separate long-context AA entry
+Grok 4.7 (Default tier),grok-4-7,46.4465506302286,FOUND,Default tier = AA base slug
+Grok 4.7 (Long context tier),,,MISSING,no separate long-context AA entry
+Kimi K2.7 Code,kimi-k2-7-code,25.8121062401836,FOUND,exact
+Kimi K3,kimi-k3,43.5938229518782,FOUND,exact

@@ -1,0 +1,15 @@
+x,y,model,deployment,hardware,gpu_count,concurrency,intelligence_index,is_cost_row,label,provider,is_controlled,mode_used
+0.033118764003847126,588.0814879852135,Qwen3.5 397B A17B (Reasoning),self-hosted,MI300X,8.0,64.0,18.4204249294815,True,"Qwen3.5-397B (MI300X, 8 GPU)",,,
+0.043281583274744406,383.514839574248,Qwen3.5 397B A17B (Reasoning),self-hosted,MI300X,8.0,32.0,18.4204249294815,False,"Qwen3.5-397B (MI300X, 8 GPU)",,,
+0.04732295819965497,281.6860736356044,Qwen3.8-Flash-Next,self-hosted,B200,1.0,16.0,39.8223021864741,True,"Qwen3.8-FN (B200, 1 GPU)",,,
+0.0610944612249491,241.7238392189602,"DeepSeek V4 Pro 0813 (Reasoning, Max Effort)",,,,,35.9967791278402,,DS-V4-Pro (DeepInfra) · H200,DeepInfra,True,lower_b
+0.07887159699942495,163.68421351685836,Qwen3.8-Flash-Next,self-hosted,B200,1.0,8.0,39.8223021864741,False,"Qwen3.8-FN (B200, 1 GPU)",,,
+0.08751668633081222,147.68936268193588,"DeepSeek V4.1 Flash (Reasoning, Max Effort)",self-hosted,B300,4.0,32.0,39.456167472527,False,"DS-V4.1-Flash (B300, 4 GPU)",,,
+0.139960454315063,127.93880410661717,"DeepSeek V4.1 Flash (Reasoning, Max Effort)",,,,,39.456167472527,,DS-V4.1-Flash (Databricks) · B300,Databricks,True,lower_b
+0.1568520892337445,49.791506734366656,"DeepSeek V4.1 Flash (Reasoning, Max Effort)",self-hosted,B300,4.0,8.0,39.456167472527,False,"DS-V4.1-Flash (B300, 4 GPU)",,,
+0.16610448180175227,38.46484066889215,GLM-5.3 (max),self-hosted,B200,8.0,8.0,44.777392385614,False,"GLM-5.3 (B200, 8 GPU)",,,
+0.1781839733695337,28.02700534643292,"DeepSeek V4.1 Flash (Reasoning, Max Effort)",self-hosted,B300,4.0,4.0,39.456167472527,False,"DS-V4.1-Flash (B300, 4 GPU)",,,
+0.18407435265447697,21.59681302472805,"DeepSeek V4.1 Flash (Reasoning, Max Effort)",self-hosted,B300,4.0,2.0,39.456167472527,False,"DS-V4.1-Flash (B300, 4 GPU)",,,
+0.1955080701952301,20.712449053526818,GLM-5.3 (max),self-hosted,B200,8.0,4.0,44.777392385614,False,"GLM-5.3 (B200, 8 GPU)",,,
+0.20048916752504492,13.817427259631083,GLM-5.3 (max),self-hosted,B200,8.0,1.0,44.777392385614,False,"GLM-5.3 (B200, 8 GPU)",,,
+0.20081967683874283,9.94603740485367,Kimi K3 (max),self-hosted,GB200,16.0,1.0,43.5938229518782,False,"Kimi K3 (GB200, 16 GPU)",,,
